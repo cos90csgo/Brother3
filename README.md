@@ -1,15 +1,35 @@
-## Bro3@Projekt星月
-您应该在很多地方都看过我们的作品了吧  
-那么，真正的我们，或者说正版的我们在哪里？  
-这才是官方正版哦，访问需要挂梯子↓
-- **官方推特**：[ReverseRain1999](https://x.com/ReverseRain1999)
-- **Pixiv 主页**：[点击访问 P 站主页](https://www.pixiv.net/users/17128645)  
+# ✨ Bro3@Projekt星月 · 官方渠道说明
 
-而禁漫这类第三方平台上的作品根本就不是我们上传的  
-- 原本是有Q群的，但是为避免“风险”，我们还是决定关群
-- 现在，星月在[Patreon](https://www.patreon.com/cw/StarCrescent)售卖作品，粉丝交流也在Patreon进行
-- 您可以用PayPal来赞助我们[PayPal教程.Bilibili](https://www.bilibili.com/video/BV1c5qjBBEgc)
-- PayPal不需要弄什么烦人的外币卡，可以绑定中国银行卡  
+您应该已经在很多地方看过我们的作品了吧？为了防止大家迷路或支持到错误的地方，特此整理 **Projekt星月** 的唯一官方正版渠道与赞助方式。
+
+> [!IMPORTANT]
+> **正版声明**：禁漫等第三方平台上的作品均**非**我们官方上传。为避免不必要的“风险”，原本的 Q 群已关闭，请认准以下官方渠道！
+
+---
+
+## 🔗 一、 官方正版渠道
+
+以下为官方唯一指定主页（*部分平台访问需自行准备网络工具*）：
+
+| 平台 | 渠道说明 | 官方链接 |
+| :--- | :--- | :--- |
+| **X (Twitter)** | 官方动态与日常更新 | [ReverseRain1999](https://x.com/ReverseRain1999) |
+| **Pixiv** | 作品公开展示主页 | [点击访问 P 站主页](https://www.pixiv.net/users/17128645) |
+| **Patreon** | 作品售卖 & 粉丝交流唯一阵地 | [点击前往 Patreon](https://www.patreon.com/cw/StarCrescent) |
+
+---
+
+## 💳 二、 赞助与支持方式
+
+目前星月的作品售卖及粉丝交流已全部转移至 **Patreon** 进行，欢迎各位通过 **PayPal** 赞助支持我们：
+
+1. **绑定银行卡**
+   - 无需办理繁琐的外币卡，PayPal 可**直接绑定中国大陆银行卡**进行支付。
+2. **查看教程**
+   - 不太清楚如何操作的小伙伴，可以参考这个视频教程：[PayPal 教程（Bilibili）](https://www.bilibili.com/video/BV1c5qjBBEgc)
+
+---
+
 
 ### 部分作品展示
 
@@ -37,3 +57,4 @@
 <p align="left">
   <img src="https://raw.githubusercontent.com/cos90csgo/Gemini-Student-Guide/refs/heads/main/Images/05-%E6%98%8E%E6%97%A5%E6%96%B9%E8%88%9F%20%E9%9E%AD%E5%88%83%E4%B8%80%E5%AE%B6.jpg" width="720" />
 </p>
+⭐ **感谢大家一直以来的支持！认准正版渠道，我们在 Patreon 等你。**
